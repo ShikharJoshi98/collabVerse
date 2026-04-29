@@ -6,7 +6,7 @@ const logger = require("./utils/logger");
 
 const app = express();
 
-app.use('/auth',
+app.use('/auth-service',
     createProxyMiddleware({
         target: serverConfig.AUTH_URL,
         changeOrigin: true
