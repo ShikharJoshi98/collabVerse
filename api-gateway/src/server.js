@@ -20,7 +20,7 @@ app.use('/chat',
     })
 );
 
-app.use('/world',
+app.use('/world-service',
     createProxyMiddleware({
         target: serverConfig.WORLD_URL,
         changeOrigin: true
